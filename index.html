@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Therapy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1581594693702-fbdc51b2763b');
+background-size:cover;
+background-attachment:fixed;
+background-position:center;
+color:#fff;
+line-height:1.8;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:100px 20px 70px;
+backdrop-filter:blur(6px);
+}
+
+header h1{
+font-size:60px;
+letter-spacing:3px;
+margin-bottom:10px;
+text-shadow:2px 2px 12px rgba(0,0,0,0.7);
+}
+
+header p{
+font-size:18px;
+opacity:0.9;
+}
+
+.author{
+font-size:16px;
+margin-top:10px;
+color:#bdeaff;
+}
+
+/* NAVBAR FIXED FOR MOBILE */
+nav{
+background:rgba(10,40,70,0.8);
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:999;
+backdrop-filter:blur(8px);
+
+/* IMPORTANT FIX */
+overflow-x:auto;
+white-space:nowrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:500;
+transition:0.3s;
+
+/* IMPORTANT FIX */
+display:inline-block;
+}
+
+nav a:hover{
+color:#7fe3ff;
+}
+
+/* hide scrollbar (optional) */
+nav::-webkit-scrollbar{
+display:none;
+}
+
+/* CONTAINER */
+.container{
+width:88%;
+max-width:1100px;
+margin:auto;
+padding:40px 0;
+}
+
+section{
+background:rgba(255,255,255,0.12);
+padding:35px;
+margin-bottom:30px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+section:hover{
+transform:translateY(-5px);
+}
+
+section h2{
+font-size:30px;
+margin-bottom:15px;
+color:#7fe3ff;
+}
+
+section p, li{
+font-size:17px;
+margin-bottom:12px;
+text-align:justify;
+}
+
+ul{
+padding-left:25px;
+}
+
+.image-box{
+margin-top:20px;
+text-align:center;
+}
+
+.image-box img{
+width:100%;
+max-height:420px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.image-box img:hover{
+transform:scale(1.03);
+}
+
+footer{
+background:rgba(5,25,50,0.9);
+padding:25px;
+text-align:center;
+font-size:15px;
+margin-top:30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+header h1{
+font-size:40px;
+}
+
+nav a{
+margin:0 10px;
+font-size:14px;
+}
+
+section h2{
+font-size:24px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Gene Therapy</h1>
+<p class="author">Kristine L. Guballo • Pedro Gunda</p>
+</header>
+
+<nav>
+<a href="#what">Overview</a>
+<a href="#principles">Principles</a>
+<a href="#process">Process</a>
+<a href="#types">Types</a>
+<a href="#stem">Stem Cells</a>
+<a href="#importance">Importance</a>
+<a href="#references">References</a>
+</nav>
+
+<div class="container">
+
+<section id="what">
+<h2>What is Gene Therapy?</h2>
+<p>Gene therapy is a modern medical approach that focuses on changing or fixing genes inside the body to treat diseases. Instead of just managing symptoms, it directly targets the root cause—our DNA. Scientists can repair, remove, or replace faulty genes so the body can function properly again.</p>
+
+<p>This method is especially useful for genetic disorders, cancers, and some viral infections, making it one of the most promising breakthroughs in medicine today.</p>
+
+<div class="image-box">
+<img src="https://cdn.mos.cms.futurecdn.net/97QX5fRoqwVAQD5cZ6nPoa.jpg" alt="Gene Therapy DNA Illustration">
+</div>
+</section>
+
+<section id="principles">
+<h2>Principles of Gene Therapy</h2>
+<ul>
+<li><b>Accuracy</b> – Targets only affected cells.</li>
+<li><b>Efficient Delivery</b> – Uses vectors like modified viruses.</li>
+<li><b>Stable Expression</b> – Gene must work continuously.</li>
+<li><b>Safety</b> – Prevents immune reactions.</li>
+<li><b>Ethics</b> – Follows medical guidelines.</li>
+</ul>
+</section>
+
+<section id="process">
+<h2>Basic Processes</h2>
+<ul>
+<li><b>Replacement</b> – Replaces damaged gene.</li>
+<li><b>Inactivation</b> – Turns off harmful gene.</li>
+<li><b>Introduction</b> – Adds new gene.</li>
+</ul>
+</section>
+
+<section id="types">
+<h2>Types of Gene Therapy</h2>
+<ul>
+<li><b>Somatic</b> – Affects body cells only.</li>
+<li><b>Germline</b> – Can be inherited.</li>
+</ul>
+
+<div class="image-box">
+<img src="https://images.unsplash.com/photo-1576086213369-97a306d36557">
+</div>
+</section>
+
+<section id="stem">
+<h2>Stem Cell Gene Therapy</h2>
+<p>Combines gene therapy with stem cells to repair damaged tissues.</p>
+
+<ul>
+<li><b>Embryonic Stem Cells</b> – Can become any cell type.</li>
+<li><b>Adult Stem Cells</b> – Found in bone marrow.</li>
+</ul>
+</section>
+
+<section id="importance">
+<h2>Why It Matters</h2>
+<p>Gene therapy may cure diseases that were once untreatable and improve long-term health.</p>
+</section>
+
+<section id="references">
+<h2>References</h2>
+<ul>
+<li>World Health Organization (WHO)</li>
+<li>National Institutes of Health (NIH)</li>
+<li>National Human Genome Research Institute</li>
+<li>Nature Journal</li>
+</ul>
+</section>
+
+</div>
+
+<footer>
+© 2026 Gene Therapy Website
+</footer>
+
+</body>
+</html>
